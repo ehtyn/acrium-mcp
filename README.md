@@ -2,6 +2,8 @@
 
 # acrium-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ehtyn-acrium-mcp-272b043c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ehtyn-acrium-mcp-272b043c)
+
 Acrium MCP server: let your AI run your business.
 
 > **This repo is documentation only.** The Acrium MCP server is hosted at `https://acriumautomated.com/mcp`. There's nothing here to install, build or self-host. This repo exists so MCP directories and clients have a public place to point at.

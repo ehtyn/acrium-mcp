@@ -62,7 +62,7 @@ Never write a real token into a file that gets committed or shared.
 1. Call `list_projects`. It should return the workspaces the user granted and what the client may change in each.
 2. Call a read-only tool such as `list_notes` or `get_attention_items`. A normal response (even an empty list) means the connection works.
 
-If writes fail with a permission error, the user didn't grant that permission when connecting; they can reconnect and grant it. Anything that can start or raise ad spend waits for the owner's approval in the Acrium dashboard; that is expected, not an error.
+If writes fail with a permission error, the user didn't grant that permission when connecting; they can reconnect and grant it. Anything that can start or raise ad spend waits for the owner's approval in the Acrium dashboard, unless the owner set a hard daily limit there and lets the AI spend within it. Over that limit it's refused. Both are expected, not errors.
 
 ## More
 

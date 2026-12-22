@@ -15,7 +15,17 @@ Acrium plugs the AI a business already uses (Claude, ChatGPT, Grok, Meta AI/Muse
 - **Manage a Shopify store and inventory**: products, discounts, photos, orders and reports; inventory and SKU sync.
 - **Make and answer phone calls** (Orbit plan): a real phone number for the workspace. The AI places calls from a brief, and incoming calls are answered with instructions the owner sets. Transcripts go back to the AI.
 
-The customer's own AI does the thinking. **Anything that can start or raise ad spend waits for the owner's approval** in the Acrium dashboard, whichever AI asked; pausing never waits. Ad spend is billed by Google to the business's own account. The Approval Gate can also hold posts, store changes and emails, and TikTok posts always need a person's approval.
+The customer's own AI does the thinking.
+
+## What the tools can do, and what stops them
+
+- **Send and publish:** posts, now or scheduled, on all nine networks; public replies to comments; replies to Facebook and Instagram messages; Shopify products put on sale; emailed links to reports and client approvers; phone calls (Orbit).
+- **Spend:** by default, anything that can start or raise Google Ads spend waits for the owner's approval in the Acrium dashboard. The owner can set a **hard daily limit** there and let the AI spend within it without asking, and can switch that off any time. An AI connection can't go over the limit, change it or switch it on. The limit is on the daily budgets of the campaigns running in the ad account; Google itself can spend up to twice a daily budget on a busy day. Google bills the business's own account. Pausing never waits. Phone calls and voiceovers use the plan's AI credits.
+- **Delete:** Shopify products, photos, discounts and price rules, ad campaigns, inventory items, media files, notes, board cards and budget lines. By default, deleting from Shopify or removing a campaign waits for the owner's approval.
+- **Change access and settings:** add or remove members and client approvers, change what members can do, turn report links off, disconnect a platform, choose which actions other than ad spend wait for approval.
+- **Change:** Shopify products, prices and discount codes, stock counts, orders, leads and ad targeting.
+
+The Approval Gate can also hold posts, replies, store and stock changes, and one switch in the dashboard makes everything outbound wait for a person. Every call is in an audit log.
 
 A connection never does more than the person who made it: the AI works as you, in the workspaces you pick, with the permissions you leave on.
 
@@ -107,7 +117,7 @@ The full, current list with input schemas is in the public [server card](https:/
 | Notes & attention queue | `list_notes`, `search_notes`, `add_note`, `get_attention_items` |
 | Media & voiceovers | `create_upload_url`, `import_media_from_url`, `generate_voiceover` |
 | Roles | `list_roles`, `send_message`, `read_messages` |
-| Approvals & control | `list_pending_actions`, `decide_pending_action`, `set_approval_gate`, `set_test_mode` |
+| Approvals & control | `list_pending_actions`, `set_approval_gate`, `set_test_mode` |
 
 Reads work on any connection. Writes depend on the permissions granted when connecting, checked on every call.
 
@@ -115,7 +125,7 @@ Reads work on any connection. Writes depend on the permissions granted when conn
 
 - **Launch**: $21.49/month, after a 14-day free trial with no card: everything above except calling and voiceovers. 5 GB of storage. No AI credits needed: the customer's own AI does the thinking.
 - **Orbit**: $47.49/month: everything in Launch, plus a phone number, calls both ways and AI voiceovers. 12,000 AI credits a month pay for calls and voiceovers. 20 GB of storage.
-- **Agency**: $89/month for up to 10 client workspaces, each with everything in Launch; $8/month for each extra workspace. Seats are free, and clients can approve their own posts for free.
+- **Agency**: $89.47/month for up to 10 client workspaces, each with everything in Launch; $8.47/month for each extra workspace. Seats are free, and clients can approve their own posts for free.
 
 Try free for 14 days, no card needed (Launch; calls, phone numbers and voiceovers aren't in the trial). After that, monthly, cancel any time. Acrium doesn't make or edit videos: your AI can edit a video in its own environment, then upload it to post. Current details always live at [acriumautomated.com/llms.txt](https://acriumautomated.com/llms.txt).
 
